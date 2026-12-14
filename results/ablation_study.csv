@@ -1,0 +1,5 @@
+Configuration,Genuine Accept (%),Impostor FAR (%),Spoof Penetration (%)
+No Liveness + Loose Threshold (0.72),67.78,66.67,100.0
+No Liveness + Strict Threshold (0.62),81.11,96.67,100.0
+Passive Liveness + Threshold (0.62),81.11,96.67,30.83
+Hybrid Liveness + Threshold (0.62) [Recommended],81.11,96.67,3.33

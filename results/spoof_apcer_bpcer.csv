@@ -1,0 +1,10 @@
+Liveness Strategy,Attack Type,Samples,APCER (%) [Lower=Better],BPCER (%) [Lower=Better],ACER (%)
+PASSIVE,printed_photo,40,0.0,53.33,26.67
+PASSIVE,phone_screen,40,85.0,53.33,69.17
+PASSIVE,video_replay,40,7.5,53.33,30.42
+ACTIVE,printed_photo,40,0.0,26.67,13.33
+ACTIVE,phone_screen,40,0.0,26.67,13.33
+ACTIVE,video_replay,40,100.0,26.67,63.33
+HYBRID,printed_photo,40,0.0,42.22,21.11
+HYBRID,phone_screen,40,0.0,42.22,21.11
+HYBRID,video_replay,40,10.0,42.22,26.11

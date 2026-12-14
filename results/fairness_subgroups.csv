@@ -1,0 +1,4 @@
+Subgroup,Sample Count,Mean Similarity,True Accept Rate (%),False Reject Rate (%)
+Group_0,30,0.77,53.33,46.67
+Group_1,30,0.749,50.0,50.0
+Group_2,30,0.774,53.33,46.67

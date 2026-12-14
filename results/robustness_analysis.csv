@@ -1,0 +1,6 @@
+Condition,Probes,Mean Cosine Sim,Direct Accept (%),Flagged Manual Review (%),False Reject (%)
+blur,18,0.832,66.67,0.0,33.33
+glasses_cap,18,0.573,16.67,0.0,83.33
+low_light,18,0.756,44.44,11.11,44.44
+mask_occlusion,18,0.821,55.56,0.0,44.44
+normal,18,0.841,77.78,0.0,22.22

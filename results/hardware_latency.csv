@@ -1,0 +1,2 @@
+Avg Enrollment Time / Student (ms),Avg Recognition + Liveness Latency (ms),P95 Latency (ms),"Encrypted SQLite DB Size (30 users, KB)",Per-Student Encrypted Template (Bytes)
+83.15,7.65,16.91,60.0,256
